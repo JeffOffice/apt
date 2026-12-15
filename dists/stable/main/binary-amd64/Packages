@@ -1,21 +1,21 @@
 Package: jeffoffice
 Architecture: amd64
-Version: 0.54.0
+Version: 0.60.0
 Priority: optional
 Section: editors
 Maintainer: JeffOffice LLC <https://github.com/JeffOffice/jeffoffice>
-Installed-Size: 323028
+Installed-Size: 327544
 Provides: jeffpub, jeffpub79
 Depends: libc6 (>= 2.35), ca-certificates, libstdc++6, libgl1, libegl1, libfontconfig1, libfreetype6, libdbus-1-3, libxkbcommon0, libxkbcommon-x11-0, libx11-6, libx11-xcb1, libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-xinerama0, libxcb-xkb1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libglib2.0-0 | libglib2.0-0t64, libpulse0, libxext6, libxrandr2, libxrender1, libdrm2
 Recommends: speech-dispatcher, libspeechd2
 Conflicts: jeffpub, jeffpub79
 Replaces: jeffpub, jeffpub79
-Filename: pool/main/j/jeffoffice/jeffoffice_0.54.0_amd64.deb
-Size: 108045704
-MD5sum: 849ad1fe7105d8d9b73b6a08de9ceab8
-SHA1: 76c4ec142d792266190dfa189fc78b34029a6532
-SHA256: 3c917419a9ebfaa451dc964c499f8029959e3e8789ab9dadb22319c91ddae60c
-SHA512: 985779263eb1edf39efdab26d646020f86cc62c2c1119cc78be08ab523005bf06157dde51043ca1c001f88b87647ea63d13ca0f65ab622ab297adfdf19925a8b
+Filename: pool/main/j/jeffoffice/jeffoffice_0.60.0_amd64.deb
+Size: 109306980
+MD5sum: e1edd9b8e5d15506fd3ca9f0d04b09cb
+SHA1: 9921a8520c940cb4c4a69899362b182dfc92cb48
+SHA256: 412b9b3d809c8bdbb91d303c571811665f1e4fda4d048c3864f1e756dff72174
+SHA512: bda72b7c1a218bcd616181a54d4582a565bee805f561a35a60f1045197eac1cf05c3fea365db8cf43cb6ee4155c7ceec94fb088df307d83872750245679427f9
 Homepage: https://github.com/JeffOffice/jeffoffice
 Description: Free, open-source office suite
  JeffOffice is a free, open-source office suite. JeffPub lays out flyers,
