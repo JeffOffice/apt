@@ -2,20 +2,20 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 15 Dec 2026 13:05:00 +0000
+Date: Sat, 19 Dec 2026 23:39:55 +0000
 Description: JeffOffice, a free, open-source office suite
 Label: JeffOffice
 Origin: JeffOffice
 Suite: stable
 MD5Sum:
- 21d46bd60806889d99935ef4b3addb90             1680 main/binary-amd64/Packages
- aea77988c9de28402faa6139bec7b2b0              913 main/binary-amd64/Packages.gz
+ 1c502c1fb25f36e2500a42cd6f933dc6             1680 main/binary-amd64/Packages
+ 7bde6f37cc9958886a2f6e0c5b71235d              911 main/binary-amd64/Packages.gz
 SHA1:
- 4b922aa0ffb77345e27c6ab53b4cda94fd03b6e0             1680 main/binary-amd64/Packages
- 29d7f15f32cda189d14805cc9914392b1164953c              913 main/binary-amd64/Packages.gz
+ cff25e44f46204abe1118175f8d7d4a4550a7370             1680 main/binary-amd64/Packages
+ baddc052bc42ed8d8d5da2be0cad84e37db2af2c              911 main/binary-amd64/Packages.gz
 SHA256:
- ce97dab4c4e17a12ffdff5efc790bd22f885ce30057ef78b00e7e24221b30d71             1680 main/binary-amd64/Packages
- 3e56577d5db2006f2b0c011b7aad390a0b7d7a8e78811e2bc3b96fa7461ceb80              913 main/binary-amd64/Packages.gz
+ dc2096224fc5079720fdb4e953d9e678436f06b8b7960c607cf9e04ff6a737fd             1680 main/binary-amd64/Packages
+ bfe1472e5626ac6b3d313fc695a256558a74fada82357622ce9691c8d827914e              911 main/binary-amd64/Packages.gz
 SHA512:
- 436c2aa949166d75164f1f514cee966bf6cf87bf66eb2c5e628232a130ac1c35d49dde3095546a9b79ed7ad675f17361c3366753c246e013e9ca5414eaf488b4             1680 main/binary-amd64/Packages
- 6e10d21e971a5ed05493771cdc2347fde616725b09a12c3d59c56ba55b271777331cbd45ceb7f3a9e17972dd67554b89feab3c2a23badb89c1bab2dd9286a2b7              913 main/binary-amd64/Packages.gz
+ 73535bb348661da2bfb0800f3cecf255943398d67883dfd252da43064c42e5d3fc0d6cce3f1bd5475dc5703cf91914051098c71c7f3b29bb76c1d0021ffe32a1             1680 main/binary-amd64/Packages
+ 224e104a85bfba84864122cef31e51a4f188cad765d326bc0353828fb575e63bad9da8ae49e6811cae1c720e1b228faa45caf9d90377c4fdd087da97e255dd6b              911 main/binary-amd64/Packages.gz
