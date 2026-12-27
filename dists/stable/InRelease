@@ -5,36 +5,36 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 23:39:55 +0000
+Date: Sun, 27 Dec 2026 14:19:44 +0000
 Description: JeffOffice, a free, open-source office suite
 Label: JeffOffice
 Origin: JeffOffice
 Suite: stable
 MD5Sum:
- 1c502c1fb25f36e2500a42cd6f933dc6             1680 main/binary-amd64/Packages
- 7bde6f37cc9958886a2f6e0c5b71235d              911 main/binary-amd64/Packages.gz
+ c3e3b4b66594683fde9564da0acb5069             1680 main/binary-amd64/Packages
+ faf0e888d8f3ea100697cc19bd461fa7              910 main/binary-amd64/Packages.gz
 SHA1:
- cff25e44f46204abe1118175f8d7d4a4550a7370             1680 main/binary-amd64/Packages
- baddc052bc42ed8d8d5da2be0cad84e37db2af2c              911 main/binary-amd64/Packages.gz
+ 0df1ef0f31737d98cd4c186f515c0acff91075a1             1680 main/binary-amd64/Packages
+ 1f6e342fdd8d88e2148a890213be1f59ffb3a205              910 main/binary-amd64/Packages.gz
 SHA256:
- dc2096224fc5079720fdb4e953d9e678436f06b8b7960c607cf9e04ff6a737fd             1680 main/binary-amd64/Packages
- bfe1472e5626ac6b3d313fc695a256558a74fada82357622ce9691c8d827914e              911 main/binary-amd64/Packages.gz
+ f5db397cac5c8174377c97bfd4e3ebce63d586cb18e41be1c6e051c09ec478ce             1680 main/binary-amd64/Packages
+ 04a873eefb59cde5175e6a217d8dfaeae75cf02d100b98f8d91c3eb12e480772              910 main/binary-amd64/Packages.gz
 SHA512:
- 73535bb348661da2bfb0800f3cecf255943398d67883dfd252da43064c42e5d3fc0d6cce3f1bd5475dc5703cf91914051098c71c7f3b29bb76c1d0021ffe32a1             1680 main/binary-amd64/Packages
- 224e104a85bfba84864122cef31e51a4f188cad765d326bc0353828fb575e63bad9da8ae49e6811cae1c720e1b228faa45caf9d90377c4fdd087da97e255dd6b              911 main/binary-amd64/Packages.gz
+ 8718a1f927d88b61cfba418040701522d74500fad693ceefacd671b9aef83915f48e17fbaa63aca3405c4b5ba8b5d7c43081c052260d5f349a79da1963ba16d6             1680 main/binary-amd64/Packages
+ 73312f38af8398d4795d0af30a928c6a72bdde83cb4d84ce9e40aee0fb4cb37bc20a8048b137618471a35e4df6b63d563a090546f0e44d24420f8c39ee924064              910 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEFB8wTwrZ5j7bnUREY9qpe6zfLyoFAmsnFcsACgkQY9qpe6zf
-LyqNyQ//STx7UgioigbaV6vhZ8DlYqMIVIyVBD47zyWQspoBj+uSpTnybIUaiC8M
-+8VvGbkUHKfY7GEE5sZE9vZP3KkHzx/0c4t2jPqCuBOjRhh+JVXWna2pjHkJu6Fc
-S3mkHqjTbQ1OQpEC/OIYBHe+UUgx0wbBkT1FUN3dfg2/yly1cZtfnM787DPpEC7D
-PDxh1m7iSGG3d+wl9JBCR9lx1mconCZlgh6B343WQ6U6VQY6Xkv6Ac/MdyN7ieFY
-vNl6/UVXLdOFMrD1qLsNSFtFfEnZcbaLvPp6KHn5eyVqqubOhUO2g/JJmv4DH9HQ
-F8oxvMkK3G7iRN8fCYUzFIiDpkpLLQa+xKmlvQdF7BySA6eHySs4LInHR29YZ/Uj
-QtlU+cGdVWGmKpCdL8N52Yof81g/oepyFIn3Tx339aAYUFcFttOpQSyrN18EFkkC
-n3L9XelEaBKtARJBhnCqKfH2tDO4bL0+6Me68JMnYMTeSlb4mCsdIqjz6XG8FNCm
-VkVgh/D31AGDjxDVG7r32Nt+eUW1PFXFlxO6DsaoPx+XUEVlwfcL6VnNw9RjYKdJ
-AmH8SLUpvV7aEwGZGTPfz3PvxFa21O6KiHJyornmiEClA6XTCyevHForeFGMdEL8
-vgeFcyxIfKYfAQL2ssX+10TXezf4Bwu3NDXVyefHRHpQpi4dUcA=
-=aKCW
+iQIzBAEBCgAdFiEEFB8wTwrZ5j7bnUREY9qpe6zfLyoFAmsxHoAACgkQY9qpe6zf
+LyrvJhAAn8DLbSrD0bOkyvMzk32SAQJx3noenHjQssxgz15l2mbCA2mIiJO3don8
+iRQJ6iKg0X1KjKtcuzPJaebe3wqXt2PAN5fKqZXwQNw9c2cDzfZusz9SOALJTlZx
+HT2IbcKodOu382rbyru5CEpjXQkgoVdUaATW6K8dtOI0rl6TZKR+CTYjZG1cBmQI
+Aj/er12BGm+vOYZ7EAQ4W0cXKMlTZ25xNwsQxuRvxwVP/pouEwiqWJ25QjdzCO+s
+JHmU52DLHFr1LLax0I+PevNS2ns70quf2XaYcrNjwOoDPNLlij7OYiIf+WvRl8eW
+D5YH8j0WaD9g/BBv9WWyymh7CC4MXN+vw3T+O/J8Q0mOFzRSaGZpNVkImyjk0a4j
+566tLl4t/o3e9wUT9hhvw2JxSKFx2DwKMQJznQZa385q9s2YTxpB4YdnEUjXB3gD
+LQlUeRuwwg/8BUpR13YDCenSLKIZ3LGv2yamcfn9Vmdq7XsumIovfJQETvbeORV6
+5h6elnL5PJW+jOCPYhlm2ft7DTCDyILocrmrICaWar728BRYWXCF2a2/dlKPTcmD
+44BTv0myzu4phQJHB/jS1Td++bGPdCbBrDu5xMgnJGQsPJ90xUuqOTJH38yn/vSS
+pVQ72TEjZ4NFtKv9AKXBNzj202X2u3VXCvex3PcEK/UJ0pw+mEw=
+=D0MT
 -----END PGP SIGNATURE-----
